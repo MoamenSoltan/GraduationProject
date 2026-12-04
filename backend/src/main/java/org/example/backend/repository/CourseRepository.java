@@ -15,7 +15,7 @@ import org.springframework.security.core.parameters.P;
 import java.util.List;
 import java.util.Optional;
 
-public interface CourseRepository extends JpaRepository<Course,Long> {
+public interface  CourseRepository extends JpaRepository<Course,Long> {
     @Query("select c from Course c where c.courseCode=:code")
     Optional<Course> findByCode(@Param("code") String code);
 
